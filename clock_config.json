@@ -1,0 +1,46 @@
+{
+  "race_message_color": [255, 165, 0],
+  "race_message_car_gap": 8,
+  "race_message_background_alpha": 120,
+  "race_message_padding_x": 10,
+  "race_message": "МИР ГОНОК",
+  "race_message_seconds": 2,
+  "race_message_font_size": 30,
+  "car_count": 2,
+  "car_sprite_path": "mclaren_f1_30px (1).png",
+  "car_mirror": false,
+  "car_speed": 200,
+  "car_y": 52,
+  "car_interval_min": 0.3,
+  "car_interval_max": 2,
+  "lights_x": 58,
+  "lights_y": 63,
+  "lights_spacing": 30,
+  "lights_radius": 7,
+  "lights_box_padding": 5,
+  "lights_box_delay_seconds": 0.3,
+  "lights_step_seconds": 0.3,
+  "lights_hold_min": 0,
+  "lights_hold_max": 2,
+  "race_pause_seconds": 0,
+  "text_x": 10,
+  "text_y": 1,
+  "background_path": "racing_flag_240x80.gif",
+  "race_background_path": "sky_clouds_240x80.gif",
+  "text_dimming_intensity": 50,
+  "text_dimming_padding": 6,
+  "text_color": [255, 255, 255],
+  "outline_color": [0, 0, 0],
+  "windows": [
+    {
+      "x": 194,
+      "y": 102,
+      "rotation": 0
+    },
+    {
+      "x": 567,
+      "y": 171,
+      "rotation": 0
+    }
+  ]
+}
