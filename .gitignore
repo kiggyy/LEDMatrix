@@ -9,3 +9,4 @@ data/
 .DS_Store
 tests/
 *.bak
+clock_config.json
